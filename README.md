@@ -14,5 +14,9 @@
 - Preparing to be a Nurse.
 - Want to learn some Coding (Python, Rust, and Scala)
 
+  Projects working on
+  - KyLisi-dm
+  - DestaDie
+
 📫 How to reach me ...
 - on X:dcxrobinson
