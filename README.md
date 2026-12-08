@@ -15,7 +15,7 @@
 - Want to learn some Coding (Python, Rust, and Scala)
 
   Projects working on
-  - KyLisi-dm
+  - KyLisiWM
   - Fenster
   - DestaDie
 
