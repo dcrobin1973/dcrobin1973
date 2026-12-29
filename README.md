@@ -6,10 +6,8 @@
 - Music
 - Photography
 - Gaming
-- BMX
 - PcModding And SomeCoding
-- NFTS and Crypto
-
+  
 🌱 I’m currently learning ...
 - Preparing to be a Nurse.
 - Want to learn some Coding (Python, Rust, and Scala)
@@ -18,7 +16,7 @@
   - KyLisiWM
   - Fenster
   - DestaDie
-  - Keimeno, Terma, and Arxeio 
+  - Keimeno, Terma, and Arxeio
 
 📫 How to reach me ...
 - on X:dcxrobinson
